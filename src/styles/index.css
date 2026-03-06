@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 禁用 iOS 橡皮筋效果 */
+html,
+body {
+  overscroll-behavior: none;
+  -webkit-overflow-scrolling: touch;
+  overflow: hidden;
+  height: 100svh;
+}
+
+/* 通用滾動容器樣式 */
+.scroll {
+  overflow-y: scroll;
+  overscroll-behavior-y: contain;
+}
+
+/* 自定義滾動條樣式 - 軌道 */
+.scroll::-webkit-scrollbar {
+  /* 設定滾動條寬度 */
+  width: 0px;
+}
+
+/* 滾動條軌道樣式 */
+.scroll::-webkit-scrollbar-track {
+  /* 軌道圓角 */
+  border-radius: 3px;
+}
+
+/* 滾動條滑塊樣式 */
+.scroll::-webkit-scrollbar-thumb {
+  /* 滑塊圓角 */
+  -webkit-border-radius: 4px;
+  border-radius: 4px;
+  /* 半透明背景色 */
+  background: #ebebeb3c;
+}

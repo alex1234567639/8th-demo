@@ -1,0 +1,6 @@
+# 靜態資源快取（Netlify）：模型與影片可快取 7 天，重訪時載入更快
+/models/*
+  Cache-Control: public, max-age=604800
+
+/videos/*
+  Cache-Control: public, max-age=604800

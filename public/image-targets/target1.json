@@ -1,0 +1,23 @@
+{
+  "imagePath": "image-targets/target1_luminance.png",
+  "metadata": null,
+  "name": "target1",
+  "type": "PLANAR",
+  "properties": {
+    "left": 0,
+    "top": 146,
+    "width": 666,
+    "height": 888,
+    "isRotated": true,
+    "originalWidth": 666,
+    "originalHeight": 1179
+  },
+  "resources": {
+    "originalImage": "target1_original.png",
+    "croppedImage": "target1_cropped.png",
+    "thumbnailImage": "target1_thumbnail.png",
+    "luminanceImage": "target1_luminance.png"
+  },
+  "created": 1772689567497,
+  "updated": 1772689567497
+}
